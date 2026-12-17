@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web-evolution",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["00-web-evolution/server.js"],
+      "port": 4000
+    },
+    {
+      "name": "react-practicals",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "react-practicals", "run", "dev", "--", "--port", "5173", "--strictPort"],
+      "port": 5173
+    },
+    {
+      "name": "nextjs-practicals",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "nextjs-practicals", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}

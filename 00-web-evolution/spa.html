@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>SPA Shop</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="spa">
+  <header>
+    <strong>⚡ SPA Shop</strong>
+    <!-- data-link = "don't let the browser navigate, let our router handle it" -->
+    <nav><a href="/spa" data-link>Home</a><a href="/spa/products" data-link>Products</a><a href="/spa/about" data-link>About</a></nav>
+  </header>
+  <div class="banner">Shell loaded ONCE at <b id="loaded"></b>. After that, only JSON travels over the wire.</div>
+  <main id="view"></main>
+  <aside>
+    <p>Client-side counter (lives in JS memory):</p>
+    <button id="c">Clicked 0 times</button>
+    <p class="hint">Click it, then navigate. It survives — the page was never thrown away.</p>
+  </aside>
+  <script src="/static/spa.js"></script>
+</body>
+</html>

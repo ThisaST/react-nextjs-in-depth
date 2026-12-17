@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; margin: 0; display: grid; grid-template-columns: 1fr 280px; grid-template-rows: auto auto 1fr; min-height: 100vh; }
+header { grid-column: 1 / -1; display: flex; gap: 24px; align-items: center; padding: 14px 24px; color: #fff; }
+.mpa header { background: #7c3aed; }
+.spa header { background: #0891b2; }
+nav a { color: #fff; margin-right: 16px; text-decoration: none; font-weight: 600; }
+.banner { grid-column: 1 / -1; padding: 10px 24px; background: #fef3c7; font-size: 14px; }
+main { padding: 24px; }
+aside { padding: 24px; background: #f4f4f5; }
+button { font-size: 16px; padding: 8px 14px; cursor: pointer; }
+.hint { color: #71717a; font-size: 13px; }
