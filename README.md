@@ -9,7 +9,7 @@ Requirements: **Node 20+**, a code editor, Chrome/Edge/Firefox with **React DevT
 
 ```bash
 git clone https://github.com/ThisaST/react-nextjs-in-depth.git
-cd react-for-juniors
+cd react-nextjs-in-depth
 
 # 00 — no install needed
 node 00-web-evolution/server.js            # http://localhost:4000
