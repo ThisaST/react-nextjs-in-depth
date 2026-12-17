@@ -25,7 +25,7 @@ cd nextjs-practicals && npm install && npm run dev     # http://localhost:3000
 
 ```
 00-web-evolution/     MPA vs SPA side by side (zero dependencies)
-react-practicals/     10 labs — each: README (concept + analogy) · Exercise (broken) · Solution
+react-practicals/     12 labs — each: README (concept + analogy) · Exercise (broken) · Solution
 nextjs-practicals/    6 practicals — Server Components, rendering, routing, streaming, Server Actions, APIs
 ```
 
@@ -37,7 +37,7 @@ nextjs-practicals/    6 practicals — Server Components, rendering, routing, st
 | 8–14 | Why React · UI = f(state) · JSX · components | Lab 01 |
 | 14–22 | State as snapshots · render → commit · reconciliation & keys | Lab 02, 03 |
 | 22–30 | Effects & cleanup · refs · forms & Actions | Lab 04, 05 |
-| 30–36 | Custom hooks · Context + useReducer · where state lives | Lab 06, 07 |
+| 30–36 | Custom hooks · Context + useReducer · where state lives | Lab 06, 07 (then 11, 12) |
 | 36–42 | Performance · error boundaries · Suspense · testing | Lab 08, 09, 10 |
 | 42–47 | Production-level React: structure, tooling, checklist | — |
 | 47–57 | Next.js: RSC, rendering strategies, routing, streaming, Server Actions | N1–N6 |
@@ -48,7 +48,8 @@ nextjs-practicals/    6 practicals — Server Components, rendering, routing, st
 1. Finish every lab's Exercise without peeking at the Solution, then diff yours against it.
 2. Make all `it.todo` tests in `react-practicals/src/labs/10-testing/LoginForm.test.tsx` pass.
 3. Next.js: add a "Delete" Server Action to N5 and a `POST` handler to N6 with input validation.
-4. Stretch: rebuild Lab 04's search with **TanStack Query** and compare.
+4. Labs 11 and 12: split an oversized Context, then move the café cart to a **Zustand** store with selectors and `persist`.
+5. Stretch: rebuild Lab 04's search with **TanStack Query** and compare.
 
 ## Further reading
 

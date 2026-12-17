@@ -19,7 +19,11 @@ export default function App() {
   return (
     <div className="shell">
       <aside className="sidebar">
-        <h2>⚛️ React Practicals</h2>
+        <div className="brand">
+          <span className="brand-mark">⚛</span>
+          <h2>React Practicals</h2>
+        </div>
+        <p className="kicker">Tiqri · Engineering session</p>
         <ol>
           {labs.map((l) => (
             <li key={l.id}>
@@ -29,13 +33,15 @@ export default function App() {
             </li>
           ))}
         </ol>
+        <p className="sidebar-foot">Each lab: README → Exercise → Solution. Open React DevTools for labs 08, 11 and 12.</p>
       </aside>
 
       <main className="stage">
         <header className="lab-header">
           <div>
+            <p className="kicker">Lab {lab.id} of {labs.length}</p>
             <h1>
-              Lab {lab.id} · {lab.title}
+              {lab.title}
             </h1>
             <p className="analogy">💡 {lab.analogy}</p>
             <p className="path">

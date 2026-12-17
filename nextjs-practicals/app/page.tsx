@@ -12,17 +12,19 @@ const practicals = [
 export default function Home() {
   return (
     <>
-      <h1>Next.js Practicals</h1>
-      <p className="hint">
+      <section className="hero">
+        <p className="kicker">Tiqri · Engineering session · Part 4</p>
+        <h1>Next.js Practicals</h1>
+        <p>
         Next.js = React + a server + a router + a build system. It brings back the MPA's strengths (fast first paint,
         SEO) while keeping the SPA's feel. Each page explains its exercise; the full list is in <code>README.md</code>.
-      </p>
+        </p>
+      </section>
       <div className="grid">
         {practicals.map((p) => (
           <Link key={p.href} href={p.href} className="card">
-            <h3>
-              {p.n} · {p.title}
-            </h3>
+            <span className="n">{p.n}</span>
+            <h3>{p.title}</h3>
             <p className="hint">{p.text}</p>
           </Link>
         ))}

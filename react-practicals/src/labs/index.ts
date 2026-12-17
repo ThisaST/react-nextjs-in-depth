@@ -91,4 +91,20 @@ export const labs: Lab[] = [
     Exercise: lazy(() => import("./10-testing/Exercise")),
     Solution: lazy(() => import("./10-testing/Solution")),
   },
+  {
+    id: "11",
+    folder: "11-context-patterns",
+    title: "Context Patterns",
+    analogy: "A context is a radio station: put a ticking clock on it and every listener wakes up each second.",
+    Exercise: lazy(() => import("./11-context-patterns/Exercise")),
+    Solution: lazy(() => import("./11-context-patterns/Solution")),
+  },
+  {
+    id: "12",
+    folder: "12-zustand",
+    title: "Global State with Zustand",
+    analogy: "A Zustand store is a noticeboard with named slots: each component watches only its own slot.",
+    Exercise: lazy(() => import("./12-zustand/Exercise")),
+    Solution: lazy(() => import("./12-zustand/Solution")),
+  },
 ];
